@@ -89,4 +89,4 @@ Location
 
 **Screenshots / Demos**
 Show what the dashboard looks like.
-Example: ![Dashboard Preview](https://github.com/the-mansi-goel/Ski-dashboard/blob/main/Snapshot%20of%20the%20Dahbaord.png)
+Example: ![Dashboard Preview](https://github.com/aavegchitranshi16-hub/Bank-Churn-Dashboard/blob/main/Snapshot%20of%20Bank%20Churn%20Dashboard.png)
